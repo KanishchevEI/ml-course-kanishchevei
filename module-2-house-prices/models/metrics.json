@@ -1,0 +1,139 @@
+{
+  "module": "module-2-house-prices",
+  "dataset": "House Prices — Advanced Regression Techniques",
+  "author": "Канищев Егор И., АСОиУбз-23-1",
+  "trained_at": "2026-12-10 19:52:07",
+  "random_state": 42,
+  "data": {
+    "n_train_rows_raw": 1460,
+    "n_test_rows": 1459,
+    "n_train_after_outliers": 1458,
+    "n_outliers_removed": 2,
+    "n_features": 256,
+    "holdout_size": 292,
+    "target_transform": "log1p"
+  },
+  "versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0"
+  },
+  "models": {
+    "linear_regression": {
+      "rmse_log": 0.133241,
+      "mae_log": 0.092156,
+      "r2_log": 0.894688,
+      "rmse_real": 22497.26,
+      "mae_real": 15710.08,
+      "r2_real": 0.908372,
+      "mape_pct": 9.428,
+      "train_time_sec": 0.0358,
+      "best_params": {}
+    },
+    "ridge": {
+      "rmse_log": 0.124216,
+      "mae_log": 0.086379,
+      "r2_log": 0.908471,
+      "rmse_real": 21303.72,
+      "mae_real": 14936.95,
+      "r2_real": 0.917837,
+      "mape_pct": 8.991,
+      "train_time_sec": 0.2193,
+      "best_params": {
+        "alpha": 316.22776601683796
+      }
+    },
+    "lasso": {
+      "rmse_log": 0.113705,
+      "mae_log": 0.079866,
+      "r2_log": 0.923305,
+      "rmse_real": 19361.41,
+      "mae_real": 13699.49,
+      "r2_real": 0.932136,
+      "mape_pct": 8.221,
+      "train_time_sec": 6.7761,
+      "best_params": {
+        "alpha": 0.0031622776601683794
+      }
+    },
+    "elasticnet": {
+      "rmse_log": 0.113941,
+      "mae_log": 0.080048,
+      "r2_log": 0.922987,
+      "rmse_real": 19428.56,
+      "mae_real": 13735.31,
+      "r2_real": 0.931664,
+      "mape_pct": 8.242,
+      "train_time_sec": 20.5089,
+      "best_params": {
+        "alpha": 0.01,
+        "l1_ratio": 0.3
+      }
+    },
+    "random_forest": {
+      "rmse_log": 0.140945,
+      "mae_log": 0.090213,
+      "r2_log": 0.882158,
+      "rmse_real": 21908.03,
+      "mae_real": 15091.49,
+      "r2_real": 0.913109,
+      "mape_pct": 9.582,
+      "train_time_sec": 0.3403,
+      "best_params": {}
+    }
+  },
+  "cv_5fold": {
+    "linear_regression": {
+      "r2_mean": 0.896316,
+      "r2_std": 0.021861,
+      "rmse_mean": 0.126122,
+      "mae_mean": 0.0864
+    },
+    "ridge": {
+      "r2_mean": 0.91743,
+      "r2_std": 0.013673,
+      "rmse_mean": 0.113108,
+      "mae_mean": 0.078723
+    },
+    "lasso": {
+      "r2_mean": 0.919975,
+      "r2_std": 0.012982,
+      "rmse_mean": 0.111315,
+      "mae_mean": 0.076735
+    },
+    "elasticnet": {
+      "r2_mean": 0.91971,
+      "r2_std": 0.013399,
+      "rmse_mean": 0.111466,
+      "mae_mean": 0.076819
+    },
+    "random_forest": {
+      "r2_mean": 0.890215,
+      "r2_std": 0.010369,
+      "rmse_mean": 0.131036,
+      "mae_mean": 0.08876
+    }
+  },
+  "best_model": "lasso",
+  "lasso_selection": {
+    "n_features_total": 256,
+    "n_zeroed": 157,
+    "n_selected": 99
+  },
+  "insights_pct": {
+    "OverallQual (+1 балл)": 2.4746,
+    "TotalSF (+1 кв. фут)": 0.0043,
+    "GrLivArea (+1 кв. фут)": 0.0132,
+    "GarageCars (+1 машина)": 2.2469,
+    "TotalBath (+1 ванная)": 2.9797,
+    "HouseAge (+1 год)": -0.155,
+    "TotalSF_plus_100sf": 0.4321,
+    "TotalSF_plus_200sf": 0.8661,
+    "HouseAge_plus_10y": -1.539
+  },
+  "interpreted_model": "lasso"
+}
