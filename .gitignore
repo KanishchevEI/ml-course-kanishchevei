@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные и архивы
+*.zip
+*.7z
+*.rar
+
+# Служебное
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
