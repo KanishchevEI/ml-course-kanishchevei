@@ -1,0 +1,13 @@
+# module-2-house-prices/requirements.txt
+# Версии зафиксированы по фактическому окружению, в котором выполнен ноутбук
+# (Windows 11, Python 3.11.9). Установка: pip install -r requirements.txt
+pandas==3.1.2
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+scipy==1.17.1
+# нужен только для раздела 11 (скачивание модели по raw-ссылке GitHub);
+# при отсутствии ноутбук автоматически переходит на локальные файлы models/
+requests==2.34.2
