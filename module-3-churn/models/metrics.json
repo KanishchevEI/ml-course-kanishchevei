@@ -1,0 +1,120 @@
+{
+  "dataset": {
+    "rows": 7043,
+    "features": 23,
+    "churn_rate": 0.2653698707936959,
+    "train_size": 5634,
+    "test_size": 1409
+  },
+  "models": {
+    "Random Forest": {
+      "Accuracy": 0.7615330021291696,
+      "Precision": 0.5355805243445693,
+      "Recall": 0.7647058823529411,
+      "F1": 0.6299559471365639,
+      "ROC-AUC": 0.8393267715518355
+    },
+    "XGBoost": {
+      "Accuracy": 0.7615330021291696,
+      "Precision": 0.5386178861788617,
+      "Recall": 0.7085561497326203,
+      "F1": 0.6120092378752887,
+      "ROC-AUC": 0.8266708000723346
+    },
+    "LightGBM": {
+      "Accuracy": 0.7601135557132718,
+      "Precision": 0.5343511450381679,
+      "Recall": 0.7486631016042781,
+      "F1": 0.623608017817372,
+      "ROC-AUC": 0.8379046216642124
+    },
+    "CatBoost": {
+      "Accuracy": 0.7551454932576295,
+      "Precision": 0.5289421157684631,
+      "Recall": 0.7085561497326203,
+      "F1": 0.6057142857142858,
+      "ROC-AUC": 0.8330013691906275
+    }
+  },
+  "training_time_sec": {
+    "Random Forest": 0.4292,
+    "XGBoost": 0.2571,
+    "LightGBM": 0.1214,
+    "CatBoost": 0.8658
+  },
+  "best_model": {
+    "name": "LightGBM (Optuna)",
+    "metrics": {
+      "Accuracy": 0.7437899219304471,
+      "Precision": 0.5111111111111111,
+      "Recall": 0.7994652406417112,
+      "F1": 0.6235662148070907,
+      "ROC-AUC": 0.8460228887338862
+    },
+    "training_time_sec": 0.0642,
+    "file": "models/best_model.pkl"
+  },
+  "optuna": {
+    "n_trials": 30,
+    "best_cv_roc_auc": 0.8488200889505626,
+    "best_params": {
+      "n_estimators": 250,
+      "num_leaves": 100,
+      "max_depth": 3,
+      "learning_rate": 0.022798097926891685,
+      "subsample": 0.531822742539983,
+      "colsample_bytree": 0.745161844065437,
+      "min_child_samples": 25,
+      "reg_alpha": 0.11608230521591005,
+      "reg_lambda": 0.2500707086606834
+    },
+    "time_sec": 19.09,
+    "baseline_test_roc_auc": 0.8379046216642124,
+    "tuned_test_roc_auc": 0.8460228887338862
+  },
+  "business": {
+    "churn_rate": 0.2653698707936959,
+    "contract": {
+      "Month-to-month": 0.4270967741935484,
+      "One year": 0.11269517990495587,
+      "Two year": 0.02831858407079646
+    },
+    "internet": {
+      "DSL": 0.1895910780669145,
+      "Fiber optic": 0.4189276485788114,
+      "No": 0.07404980340760157
+    },
+    "payment": {
+      "Bank transfer (automatic)": 0.16709844559585493,
+      "Credit card (automatic)": 0.15243101182654403,
+      "Electronic check": 0.4528541226215645,
+      "Mailed check": 0.19106699751861042
+    },
+    "tenure_new": 0.5293720459149224,
+    "tenure_old": 0.1950737144911902,
+    "online_security": {
+      "No": 0.4176672384219554,
+      "No internet service": 0.07404980340760157,
+      "Yes": 0.14611193660227836
+    },
+    "tech_support": {
+      "No": 0.4163547365390153,
+      "No internet service": 0.07404980340760157,
+      "Yes": 0.15166340508806261
+    },
+    "monthly_churn": 74.44133226324237,
+    "monthly_stay": 61.26512369540008
+  },
+  "shap": {
+    "top_features": [
+      "Contract",
+      "tenure",
+      "MonthlyCharges",
+      "OnlineSecurity",
+      "TechSupport"
+    ],
+    "worst_client_index": 1090,
+    "worst_client_probability": 0.9506113393814914,
+    "base_value": -0.6089467803010798
+  }
+}
